@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c35">
+  <title>Бет табылмады · Страница не найдена — Қауіпсіз орта</title>
+  <style>
+    :root { color-scheme: light; font-family: Arial, "Segoe UI", sans-serif; color: #17383b; background: #f5f7f2; }
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; display: grid; place-items: center; margin: 0; padding: 24px; }
+    main { width: min(100%, 680px); padding: clamp(24px, 6vw, 48px); border: 1px solid #dce5dc; border-radius: 24px; background: #fff; box-shadow: 0 20px 60px rgba(20, 54, 51, .1); }
+    .mark { display: grid; width: 52px; height: 52px; place-items: center; border-radius: 17px; color: #fff; background: #1d5b55; font-size: 1.5rem; font-weight: 800; }
+    h1 { margin: 24px 0 8px; font-size: clamp(1.7rem, 5vw, 2.4rem); }
+    p { margin: 8px 0 24px; color: #526a69; line-height: 1.65; }
+    a { display: inline-flex; min-height: 46px; align-items: center; padding: 10px 18px; border-radius: 12px; color: #fff; background: #1d5b55; font-weight: 700; text-decoration: none; }
+    a:focus-visible { outline: 3px solid #b8d85c; outline-offset: 3px; }
+    hr { margin: 26px 0; border: 0; border-top: 1px solid #e4ebe4; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="mark" aria-hidden="true">Q</span>
+    <h1 lang="kk">Бұл бет табылмады</h1>
+    <p lang="kk">Мекенжай қате болуы немесе бет көшірілген болуы мүмкін. Басты бетке оралып көр.</p>
+    <h1 lang="ru">Страница не найдена</h1>
+    <p lang="ru">Возможно, адрес указан неверно или страница перемещена. Вернитесь на главную.</p>
+    <a id="homeLink" href="./index.html"><span lang="kk">Басты бетке</span>&nbsp;·&nbsp;<span lang="ru">На главную</span></a>
+  </main>
+  <script>
+    (function () {
+      "use strict";
+      if (window.location.protocol === "file:") return;
+      const parts = window.location.pathname.split("/").filter(Boolean);
+      if (parts[parts.length - 1] === "404.html") parts.pop();
+      const isProjectSite = parts[0] === "qauipsiz-orta";
+      const levels = isProjectSite ? Math.max(0, parts.length - 1) : parts.length;
+      const prefix = levels ? "../".repeat(levels) : "./";
+      document.getElementById("homeLink").href = prefix + "index.html";
+    }());
+  </script>
+</body>
+</html>

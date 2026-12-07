@@ -1,0 +1,33 @@
+{
+  "id": "./index.html",
+  "name": "Қауіпсіз орта — Безопасная среда",
+  "short_name": "Қауіпсіз орта",
+  "description": "Офлайн-құрал для профилактики кибербуллинга среди подростков.",
+  "lang": "kk",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7f2",
+  "theme_color": "#102c35",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
